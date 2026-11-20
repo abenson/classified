@@ -781,7 +781,7 @@
     paper: paper,
   )
 
-  if classified.at("title", default: none) != none {
+  if classified != none and classified.at("title", default: none) != none {
     let banner = Colorize(classified.title)
     place(top, dy: -0.5in, rect(width: 100%, stroke: none, align(center, banner)))
     place(bottom, dy: 0.5in, rect(width: 100%, stroke: none, align(center, banner)))
