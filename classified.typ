@@ -663,7 +663,7 @@
 // A brief
 
 #let Slide(
-  title: none,
+  title: [~],
   banner: none,
   outlined: true,
   body
