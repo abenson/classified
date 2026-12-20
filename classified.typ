@@ -463,7 +463,7 @@
     }
 
     if(abstract != none) {
-      abstract
+      align(center, rect(stroke: none, align(left,abstract)))
     }
 
     place(bottom, float: true,
