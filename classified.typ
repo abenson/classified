@@ -631,7 +631,11 @@
     }
     set page(margin: (right: 1in+binding), background: move(dx: -binding/2, border))
     pagebreak()
-    align(center+horizon, Colorize(classification))
+    {
+      set text(size: 24pt)
+      place(top+center, box(height: 24pt,
+      _resize_text(Colorize(classification))))
+    }
   }
 }
 
